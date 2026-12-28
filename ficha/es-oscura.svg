@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="460" viewBox="0 0 846 460" role="img" aria-label="Ficha de Angel Concha" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"><rect width="846" height="460" rx="12" fill="#161b22"/>
+<text x="26" y="42" font-size="14" fill="#e6edf3" font-weight="700" textLength="117.6">angel@arequipa</text><path d="M152.0 37.5H406" stroke="#9198a1"/>
+<text x="26" y="64" font-size="14" fill="#ffa657" textLength="58.8">Puesto:</text>
+<text x="128.8" y="64" font-size="14" fill="#a5d6ff" textLength="277.2">Tech Lead | Software Engineer III</text>
+<path d="M93.2 63H120.4" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="26" y="86" font-size="14" fill="#ffa657" textLength="58.8">Uptime:</text>
+<text x="229.6" y="86" font-size="14" fill="#a5d6ff" textLength="176.4">3+ años en producción</text>
+<path d="M93.2 85H221.2" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="26" y="108" font-size="14" fill="#ffa657" textLength="84">Ubicación:</text>
+<text x="196" y="108" font-size="14" fill="#a5d6ff" textLength="210">Arequipa, Perú, en remoto</text>
+<path d="M118.4 107H187.6" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="26" y="130" font-size="14" fill="#ffa657" textLength="75.6">Estudios:</text>
+<text x="145.6" y="130" font-size="14" fill="#a5d6ff" textLength="260.4">Ciencia de la Computación, UNSA</text>
+<path d="M110.0 129H137.2" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="26" y="152" font-size="14" fill="#ffa657" textLength="67.2">Idiomas:</text>
+<text x="280" y="152" font-size="14" fill="#a5d6ff" textLength="126">español, inglés</text>
+<path d="M101.6 151H271.6" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="26" y="190" font-size="14" fill="#e6edf3" font-weight="700" textLength="193.2">Stack, sujeto a cambios</text><path d="M227.6 185.5H406" stroke="#9198a1"/>
+<text x="26" y="212" font-size="14" fill="#ffa657" textLength="33.6">Hoy:</text>
+<text x="162.4" y="212" font-size="14" fill="#a5d6ff" textLength="243.6">Java, Spring, TypeScript, AWS</text>
+<path d="M68.0 211H154.0" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="26" y="234" font-size="14" fill="#ffa657" textLength="67.2">También:</text>
+<text x="154" y="234" font-size="14" fill="#a5d6ff" textLength="252">React, Python, Postgres, Kafka</text>
+<path d="M101.6 233H145.6" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="26" y="256" font-size="14" fill="#ffa657" textLength="58.8">Mañana:</text>
+<text x="179.2" y="256" font-size="14" fill="#a5d6ff" textLength="226.8">¿Rust? ¿Go? Dame una semana</text>
+<path d="M93.2 255H170.8" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="26" y="278" font-size="14" fill="#ffa657" textLength="67.2">Siempre:</text>
+<text x="280" y="278" font-size="14" fill="#a5d6ff" textLength="126">los fundamentos</text>
+<path d="M101.6 277H271.6" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="440" y="42" font-size="14" fill="#e6edf3" font-weight="700" textLength="67.2">Qué hago</text><path d="M515.6 37.5H820" stroke="#9198a1"/>
+<text x="440" y="64" font-size="14" fill="#ffa657" textLength="75.6">Integrar:</text>
+<text x="568" y="64" font-size="14" fill="#a5d6ff" textLength="252">APIs, webhooks, pagos, eventos</text>
+<path d="M524.0 63H559.6" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="440" y="86" font-size="14" fill="#ffa657" textLength="100.8">IA aplicada:</text>
+<text x="677.2" y="86" font-size="14" fill="#a5d6ff" textLength="142.8">RAG, agentes, MCP</text>
+<path d="M549.2 85H668.8" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="440" y="108" font-size="14" fill="#ffa657" textLength="58.8">Operar:</text>
+<text x="601.6" y="108" font-size="14" fill="#a5d6ff" textLength="218.4">observabilidad, incidentes</text>
+<path d="M507.2 107H593.2" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="440" y="146" font-size="14" fill="#e6edf3" font-weight="700" textLength="67.2">Contacto</text><path d="M515.6 141.5H820" stroke="#9198a1"/>
+<text x="440" y="168" font-size="14" fill="#ffa657" textLength="33.6">Web:</text>
+<text x="702.4" y="168" font-size="14" fill="#a5d6ff" textLength="117.6">angeltomas.dev</text>
+<path d="M482.0 167H694.0" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="440" y="190" font-size="14" fill="#ffa657" textLength="58.8">Correo:</text>
+<text x="559.6" y="190" font-size="14" fill="#a5d6ff" textLength="260.4">conchalaymeangeltomas@gmail.com</text>
+<path d="M507.2 189H551.2" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="440" y="212" font-size="14" fill="#ffa657" textLength="75.6">LinkedIn:</text>
+<text x="618.4" y="212" font-size="14" fill="#a5d6ff" textLength="201.6">angel-tomas-concha-layme</text>
+<path d="M524.0 211H610.0" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="440" y="234" font-size="14" fill="#ffa657" textLength="58.8">TikTok:</text>
+<text x="702.4" y="234" font-size="14" fill="#a5d6ff" textLength="117.6">@angel.tomas.c</text>
+<path d="M507.2 233H694.0" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="440" y="256" font-size="14" fill="#ffa657" textLength="84">Instagram:</text>
+<text x="727.6" y="256" font-size="14" fill="#a5d6ff" textLength="92.4">@angel_mcsd</text>
+<path d="M532.4 255H719.2" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="440" y="278" font-size="14" fill="#ffa657" textLength="16.8">X:</text>
+<text x="702.4" y="278" font-size="14" fill="#a5d6ff" textLength="117.6">@angel_tomas_c</text>
+<path d="M465.2 277H694.0" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="26" y="316" font-size="14" fill="#e6edf3" font-weight="700" textLength="75.6">Proyectos</text><path d="M110.0 311.5H820" stroke="#9198a1"/>
+<rect x="26.5" y="334.5" width="255.66666666666669" height="100" rx="7" fill="#0d1117" stroke="#30363d"/>
+<text x="40" y="360" font-size="15" fill="#ffa657" font-weight="700" textLength="45">Calce</text>
+<text x="171.17" y="360" font-size="12.5" fill="#9198a1" textLength="97.5">en desarrollo</text>
+<text x="40" y="383" font-size="13" fill="#e6edf3" textLength="187.2">Arma outfits con ropa de</text>
+<text x="40" y="400.5" font-size="13" fill="#e6edf3" textLength="187.2">tiendas reales y míralos</text>
+<text x="40" y="418" font-size="13" fill="#e6edf3" textLength="148.2">puestos en tu foto.</text>
+<rect x="295.1666666666667" y="334.5" width="255.66666666666669" height="100" rx="7" fill="#0d1117" stroke="#30363d"/>
+<text x="308.67" y="360" font-size="15" fill="#ffa657" font-weight="700" textLength="63">MiMalla</text>
+<text x="477.33" y="360" font-size="12.5" fill="#7ee787" textLength="60">en línea</text>
+<text x="308.67" y="383" font-size="13" fill="#e6edf3" textLength="148.2">Mallas curriculares</text>
+<text x="308.67" y="400.5" font-size="13" fill="#e6edf3" textLength="202.8">interactivas para entender</text>
+<text x="308.67" y="418" font-size="13" fill="#e6edf3" textLength="85.8">tu carrera.</text>
+<rect x="563.8333333333334" y="334.5" width="255.66666666666669" height="100" rx="7" fill="#0d1117" stroke="#30363d"/>
+<text x="577.33" y="360" font-size="15" fill="#ffa657" font-weight="700" textLength="54">Umbral</text>
+<text x="708.5" y="360" font-size="12.5" fill="#9198a1" textLength="97.5">en desarrollo</text>
+<text x="577.33" y="383" font-size="13" fill="#e6edf3" textLength="117">Juego de cartas</text>
+<text x="577.33" y="400.5" font-size="13" fill="#e6edf3" textLength="195">multijugador de confianza</text>
+<text x="577.33" y="418" font-size="13" fill="#e6edf3" textLength="85.8">y traición.</text>
+</svg>
