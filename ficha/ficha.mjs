@@ -13,7 +13,7 @@ const idiomas = {
           ['Uptime', '3+ years in production'],
           ['Location', 'Arequipa, Peru, remote'],
           ['Education', 'Computer Science, UNSA'],
-          ['Languages', 'Spanish, English'],
+          ['Languages', 'Spanish, English, French'],
         ]],
         ['Stack, subject to change', [
           ['Today', 'Java, Spring, TypeScript, AWS'],
@@ -54,7 +54,7 @@ const idiomas = {
           ['Uptime', '3+ años en producción'],
           ['Ubicación', 'Arequipa, Perú, en remoto'],
           ['Estudios', 'Ciencia de la Computación, UNSA'],
-          ['Idiomas', 'español, inglés'],
+          ['Idiomas', 'español, inglés, francés'],
         ]],
         ['Stack, sujeto a cambios', [
           ['Hoy', 'Java, Spring, TypeScript, AWS'],

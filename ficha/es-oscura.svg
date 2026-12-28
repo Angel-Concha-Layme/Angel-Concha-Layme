@@ -13,8 +13,8 @@
 <text x="145.6" y="130" font-size="14" fill="#a5d6ff" textLength="260.4">Ciencia de la Computación, UNSA</text>
 <path d="M110.0 129H137.2" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
 <text x="26" y="152" font-size="14" fill="#ffa657" textLength="67.2">Idiomas:</text>
-<text x="280" y="152" font-size="14" fill="#a5d6ff" textLength="126">español, inglés</text>
-<path d="M101.6 151H271.6" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
+<text x="204.4" y="152" font-size="14" fill="#a5d6ff" textLength="201.6">español, inglés, francés</text>
+<path d="M101.6 151H196.0" stroke="#4b535d" stroke-width="1.6" stroke-dasharray="1.6 4"/>
 <text x="26" y="190" font-size="14" fill="#e6edf3" font-weight="700" textLength="193.2">Stack, sujeto a cambios</text><path d="M227.6 185.5H406" stroke="#9198a1"/>
 <text x="26" y="212" font-size="14" fill="#ffa657" textLength="33.6">Hoy:</text>
 <text x="162.4" y="212" font-size="14" fill="#a5d6ff" textLength="243.6">Java, Spring, TypeScript, AWS</text>
